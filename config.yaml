@@ -1,0 +1,12 @@
+camera:
+  index: 0
+  width: 1280
+  height: 720
+  fps: 30
+  backend: dshow
+  warmup_frames: 5
+
+capture:
+  output_dir: captures
+  image_format: jpg
+  jpeg_quality: 95
